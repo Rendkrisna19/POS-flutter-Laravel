@@ -1,0 +1,21 @@
+import 'package:flutter/material.dart';
+
+class DashboardScreen extends StatelessWidget {
+  const DashboardScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Dashboard Kasir'),
+        backgroundColor: Colors.blue[700],
+      ),
+      body: const Center(
+        child: Text(
+          'Login Berhasil! Selamat Datang.',
+          style: TextStyle(fontSize: 24),
+        ),
+      ),
+    );
+  }
+}
